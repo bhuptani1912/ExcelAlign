@@ -91,6 +91,11 @@ export default function App() {
             <span className="header-title">ExcelAlign</span>
           </div>
           <p className="header-subtitle">Standardize Excel column names and order to match a template</p>
+          <p className="header-description">
+            Upload a template Excel file to define the target column structure, then upload one or more Excel files to align.
+            ExcelAlign will rename columns, reorder them to match the template, fill in any missing columns, and let you download the results —
+            all processed locally in your browser with no data leaving your device.
+          </p>
         </div>
       </header>
 

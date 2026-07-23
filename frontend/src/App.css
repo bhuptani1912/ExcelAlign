@@ -26,6 +26,7 @@ body {
 .header-logo ifx-icon { font-size: 1.8rem; }
 .header-title { letter-spacing: 0.5px; }
 .header-subtitle { margin-top: 4px; font-size: 0.9rem; opacity: 0.85; }
+.header-description { margin-top: 10px; font-size: 0.82rem; opacity: 0.75; max-width: 680px; line-height: 1.55; }
 
 .app-main {
   flex: 1;
