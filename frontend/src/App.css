@@ -1,0 +1,170 @@
+
+/* ── Reset & base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif;
+  background: #f4f5f7;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+/* ── App shell ── */
+.app-root { display: flex; flex-direction: column; min-height: 100vh; }
+
+.app-header {
+  background: #0a8276;
+  color: #fff;
+  padding: 16px 24px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.header-inner { max-width: 900px; margin: 0 auto; }
+.header-logo {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.5rem; font-weight: 700;
+}
+.header-logo ifx-icon { font-size: 1.8rem; }
+.header-title { letter-spacing: 0.5px; }
+.header-subtitle { margin-top: 4px; font-size: 0.9rem; opacity: 0.85; }
+
+.app-main {
+  flex: 1;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 0.8rem;
+  color: #666;
+  border-top: 1px solid #ddd;
+  background: #fff;
+}
+
+/* ── Section cards ── */
+.section-card {
+  background: #fff;
+  border: 1px solid #dde1e6;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.section-title {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 1.1rem; font-weight: 600;
+  margin-bottom: 6px; color: #006db7;
+}
+.section-desc { font-size: 0.88rem; color: #555; margin-bottom: 16px; }
+
+/* ── Upload row ── */
+.upload-row {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+/* ── Column preview ── */
+.column-preview { margin-top: 16px; }
+.column-preview-label { font-size: 0.85rem; font-weight: 600; color: #444; margin-bottom: 8px; }
+.column-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* ── Mapping rows ── */
+.mapping-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 12px; }
+.mapping-row {
+  display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap;
+}
+.mapping-field { flex: 1; min-width: 160px; }
+.mapping-arrow { font-size: 1.3rem; color: #006db7; padding-bottom: 6px; }
+.mapping-actions { margin-top: 4px; }
+
+/* ── File list ── */
+.file-count { font-size: 0.88rem; color: #555; }
+.file-list { margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+.file-item {
+  display: flex; align-items: center; gap: 8px;
+  background: #f8f9fc; border: 1px solid #e0e3ea;
+  border-radius: 6px; padding: 8px 12px; font-size: 0.88rem;
+}
+.file-name { flex: 1; font-weight: 500; }
+.file-size { color: #888; }
+.remove-file-btn {
+  background: none; border: none; cursor: pointer;
+  color: #c00; display: flex; align-items: center; padding: 2px;
+}
+.remove-file-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.empty-hint { font-size: 0.85rem; color: #888; font-style: italic; margin-top: 4px; }
+
+/* ── Options card ── */
+.option-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+/* ── Process section ── */
+.process-section {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  padding: 20px;
+}
+.spinner-wrapper {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 0.95rem; color: #555;
+}
+.process-hint { font-size: 0.85rem; color: #888; }
+
+/* ── Notification ── */
+.notification-bar {
+  max-width: 900px; width: 100%;
+  margin: 12px auto 0;
+  padding: 0 16px;
+}
+
+/* ── Results ── */
+.results-card { border-left: 4px solid #006db7; }
+.results-header {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 10px; margin-bottom: 14px;
+}
+.results-list { display: flex; flex-direction: column; gap: 8px; }
+.result-item {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; flex-wrap: wrap;
+  background: #f0f7ff; border: 1px solid #c2daf5;
+  border-radius: 6px; padding: 10px 14px;
+}
+.result-names {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.88rem; flex: 1;
+}
+.result-original { color: #555; }
+.result-processed { font-weight: 600; color: #006db7; }
+
+.errors-section { margin-top: 16px; }
+.errors-title {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 0.95rem; font-weight: 600; color: #c00;
+  margin-bottom: 8px;
+}
+.errors-list { display: flex; flex-direction: column; gap: 6px; }
+.error-item {
+  display: flex; flex-direction: column;
+  background: #fff5f5; border: 1px solid #fcc;
+  border-radius: 6px; padding: 8px 12px; font-size: 0.85rem;
+}
+.error-filename { font-weight: 600; }
+.error-message { color: #c00; margin-top: 2px; }
+
+code { background: #eef; padding: 1px 4px; border-radius: 3px; font-size: 0.85em; }
+
+/* ── Badges (replace IfxTag) ── */
+.badge {
+  display: inline-flex; align-items: center;
+  padding: 2px 10px; border-radius: 12px;
+  font-size: 0.78rem; font-weight: 600; white-space: nowrap;
+}
+.badge-cyan    { background: #e0f4fb; color: #0077a8; border: 1px solid #a8dcef; }
+.badge-grey    { background: #f0f0f0; color: #444;    border: 1px solid #d0d0d0; }
+.badge-success { background: #e6f5ec; color: #1a7c3e; border: 1px solid #9ed8b3; }
